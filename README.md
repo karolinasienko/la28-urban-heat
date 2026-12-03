@@ -1,4 +1,4 @@
-# Urban heat around LA28 Olympic facilities
+# Urban Heat Around LA28 Olympic Facilities
 
 ![Source: Locale Magazine](images/la_memorial_coliseum.jpg)
 <p align="center">
