@@ -8,23 +8,30 @@
 
 ## About
 
-This repository contains an analysis of that uses Landsat surface temperature data to determine which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole on a clear summer day, and by how much. It answers this question in relative terms: how many degrees above or below the urban area’s average each facility is, on the same date.
+This repository contains an analysis that was completed as part of EDS 220: Working with Environmental Datasets at the Bren School of Environmental Science & Management, UC Santa Barbara. It uses Landsat surface temperature data to calculate the average surface temperatures of the Los Angeles 2028 Summer Olympic and Paralympic Games facilities and compare them to the LA urban area's average.
 
+It answers the following questions:
+
+* How many degrees above or below the urban area’s average is each facility, on the same date?
+
+* Which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole on a clear summer day, and by how much?
 
 **Highlights**
 
-* 
+* Search the Microsoft Planetary Computer STAC catalog for Landsat Collection 2 Level-2 scenes (`landsat-c2-l2`), filtering by percent cloud cover and checking which scenes cover all 19 Olympic facilities.
 
+* Convert the `lwir11` surface temperature values to degrees Celsius using the scale factor and offset stored in the STAC metadata.
 
-This project was completed as part of EDS 220: Working with Environmental Datasets at the Bren School of Environmental Science & Management, UC Santa Barbara.
+* Reproject vector data to the raster's UTM CRS so facility buffers can be created in meters.
+
+* Calculate zonal statistics by clipping the raster to 500 m buffers with `.rio.clip()`, then calculate and compare the facilities' temperature differences to the urban area's average temperature.
+
 
 ## Repository Structure
 ```
 la28-urban-heat
-│
 ├── LICENSE
 ├── README.md
-├── data/
 ├── images
 │   └── la_memorial_coliseum.jpg
 └── la28-urban-heat.ipynb
@@ -54,15 +61,12 @@ Access the landsat-c2-l2 collection from the Microsoft Planetary Computer STAC c
 
 None of the datasets are held in this repository. The facilities data was given by our instructor. The TIGER/Line shapefiles and the Landsat data from the Microsoft Planetary Computer STAC catalog can be accessed from the links in the References.
 
-## Package Dependencies
-
-The analysis requires the following packages:
-
-
 
 ## References
 
 Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+
+Locale Editors. (2025, October 4). *5 fun facts that make the Coliseum USC’s golden home (Best paired with Modelo Oro)*. Locale Magazine. https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/
 
 Microsoft. (n.d.). Landsat Collection 2 Level-2. *Microsoft Planetary Computer*. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
