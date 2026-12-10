@@ -49,21 +49,21 @@ This analysis uses three datasets:
 
 **LA28 facilities**
 
-A CSV file with the 19 permanent, on-land LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the official LA28 venue list, cross-referenced with the venue statuses on Wikipedia. It includes stadiums and arenas (e.g. SoFi Stadium, Crypto.com Arena, the Rose Bowl, Dodger Stadium) and other permanent sites such as Riviera Country Club, Santa Anita Park and the Fairplex. It leaves out:
+A CSV file with the 19 permanent, on-land LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the official [LA28 venue list](https://www.olympics.com/en/la28/venues), cross-referenced with the venue statuses on [Wikipedia](https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics). It includes stadiums, arenas, and other permanent sites. It leaves out:
 
-* temporary venues (e.g. Venice Beach, Sepulveda Basin), since Landsat can only see what is built today;
+* temporary venues, since Landsat can only see what is built today;
 
-* water venues (e.g. the Port of Los Angeles, Long Beach Marine Stadium), since over water Landsat measures the water surface;
+* water venues, since over water Landsat measures the water surface;
 
-* venues outside the Los Angeles area (e.g. Trestles, Oklahoma City, and the football stadiums in other cities).
+* venues outside the Los Angeles area.
 
 **The U.S. Census Bureau’s 2026 TIGER/Line shapefiles for LA urban areas**
 
-The Census defines urban areas as densely developed territory, so the average temperature over this polygon represents the city people live in, without the mountains, desert or ocean that a county or city boundary would include. This is the reference area you will compare each facility to. The name for the LA area is Los Angeles–Long Beach–Anaheim, CA.
+The Census defines urban areas as densely developed territory, so the average temperature over this polygon represents the city people live in, without the mountains, desert or ocean that a county or city boundary would include. This is the reference area that each facility is compared to. The name for the LA area is Los Angeles–Long Beach–Anaheim, CA.
 
 **Landsat Collection 2 Level-2 surface temperature**
 
-Access the `landsat-c2-l2` collection from the Microsoft Planetary Computer STAC catalog. You will use the surface temperature asset (`lwir11`). Pixels are 30m, resampled from the thermal sensor’s native 100m resolution.
+The `landsat-c2-l2` collection is accessed from the Microsoft Planetary Computer STAC catalog. The surface temperature asset (`lwir11`) was used, where pixels are 30m and resampled from the thermal sensor’s native 100m resolution.
 
 None of the datasets are held in this repository. The facilities data was provided by our instructor. The TIGER/Line shapefiles and the Landsat data from the Microsoft Planetary Computer STAC catalog can be accessed from the links in the References.
 
