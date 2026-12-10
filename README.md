@@ -1,8 +1,11 @@
 # Urban Heat Around LA28 Olympic Facilities
 
-!Los Angeles Memorial Coliseum [Source: Locale Magazine](images/la_memorial_coliseum.jpg)
-<p align="center">
-  <a href="https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/">Source: Locale Magazine</a>
+<p align ="center">
+<img src="images/la_memorial_coliseum.jpg" width="75%">
+</p>
+
+<p align ="center">
+<a href ="https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/">Source: Locale Magazine</a>
 </p>
 
 
@@ -68,7 +71,7 @@ None of the datasets are held in this repository. The facilities data was provid
 
 Author: [Karolina Sienko](https://github.com/karolinasienko)
 
-Contributors: [Carmen Galaz García](https://github.com/carmengg), [Fatiq Nadeem](https://github.com/fatiqnadeem)
+Contributors: [Carmen Galaz García](https://github.com/carmengg) & [Fatiq Nadeem](https://github.com/fatiqnadeem)
 
 
 ## References
