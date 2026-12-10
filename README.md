@@ -1,6 +1,6 @@
 # Urban Heat Around LA28 Olympic Facilities
 
-![Source: Locale Magazine](images/la_memorial_coliseum.jpg)
+!Los Angeles Memorial Coliseum [Source: Locale Magazine](images/la_memorial_coliseum.jpg)
 <p align="center">
   <a href="https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/">Source: Locale Magazine</a>
 </p>
@@ -32,6 +32,9 @@ It answers the following questions:
 la28-urban-heat
 ├── LICENSE
 ├── README.md
+├── data
+│   ├── la28-facilities.csv
+│   └── tl_2026_us_uac20/
 ├── images
 │   └── la_memorial_coliseum.jpg
 └── la28-urban-heat.ipynb
@@ -57,19 +60,27 @@ The Census defines urban areas as densely developed territory, so the average te
 
 **Landsat Collection 2 Level-2 surface temperature**
 
-Access the landsat-c2-l2 collection from the Microsoft Planetary Computer STAC catalog. You will use the surface temperature asset (lwir11). Pixels are 30 m, resampled from the thermal sensor’s native 100 m resolution.
+Access the `landsat-c2-l2` collection from the Microsoft Planetary Computer STAC catalog. You will use the surface temperature asset (`lwir11`). Pixels are 30m, resampled from the thermal sensor’s native 100m resolution.
 
-None of the datasets are held in this repository. The facilities data was given by our instructor. The TIGER/Line shapefiles and the Landsat data from the Microsoft Planetary Computer STAC catalog can be accessed from the links in the References.
+None of the datasets are held in this repository. The facilities data was provided by our instructor. The TIGER/Line shapefiles and the Landsat data from the Microsoft Planetary Computer STAC catalog can be accessed from the links in the References.
+
+## Authors and Contributors
+
+Author: [Karolina Sienko](https://github.com/karolinasienko)
+
+Contributors: [Carmen Galaz García](https://github.com/carmengg), [Fatiq Nadeem](https://github.com/fatiqnadeem)
 
 
 ## References
 
-Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+Galaz García, C. (2025). *EDS 220: Working with environmental datasets* [Course website]. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
-LA28, “Venues,” LA28. 2026. Available: https://la28.org/en/games-plan/venues.html.
+LA28. (2026). Venues. https://la28.org/en/games-plan/venues.html
 
-Locale Editors. (2025, October 4). *5 fun facts that make the Coliseum USC’s golden home (Best paired with Modelo Oro)*. Locale Magazine. https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/
+Locale Editors. (2025, October 4). *5 fun facts that make the Coliseum USC’s golden home (best paired with Modelo Oro)*. Locale Magazine. https://localemagazine.com/fun-facts-that-make-the-coliseum-usc-golden-home/
 
-U.S. Census Bureau. (2026). TIGER/Line shapefiles, 2026. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
+U.S. Census Bureau. (2026). *TIGER/Line shapefiles, 2026*. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
 
-U.S. Geological Survey, “Landsat Collection 2 Level-2,” Microsoft Planetary Computer. 2026. doi: 10.5066/P9OGBGM6. Available: https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2.
+U.S. Geological Survey. (2026). *Landsat Collection 2 Level-2*. Microsoft Planetary Computer. https://doi.org/10.5066/P9OGBGM6
+
+Wikipedia contributors. (2024, October 31). *Venues of the 2028 Summer Olympics and Paralympics*. Wikipedia. https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics
